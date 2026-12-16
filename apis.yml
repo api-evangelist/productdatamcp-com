@@ -1,0 +1,29 @@
+aid: productdatamcp-com
+name: Product Data MCP
+description: 'Product Data MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/productdatamcp-com/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-16'
+modified: '2026-12-16'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://productdatamcp.com/?ref=apisio
+- type: Documentation
+  url: https://productdatamcp.com/docs
+x-submission-notes: 'OpenAPI: https://productdatamcp.com/openapi.json llms.txt: https://productdatamcp.com/llms.txt
+  MCP server: https://productdatamcp.com/mcp'
+x-submission-probe: 200 https://productdatamcp.com/ | z=404 | docs:200 api:404 openapi.json:200 llms.txt:200  |
+  park= | Product Data API &amp; MCP Server for AI Agents | Product Data MCP | apis.io=404 gh=no
