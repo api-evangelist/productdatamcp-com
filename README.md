@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Product Data MCP is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://productdatamcp.com/?ref=apisio
+Product Data MCP provides a comprehensive product data API and MCP server that enables AI agents to search, retrieve, and analyze product information, pricing, offers, price history, reviews, best sellers, and shopper search volume across major US and European e‑commerce sites and marketplaces. It is designed for e‑commerce teams, sellers, developers, and deal hunters to integrate product insights into AI assistants like Claude or custom agents.
+
+**Areas:** product data · API · AI agents · price comparison · reviews
+
+## Product Data MCP on APIs.io
+
+Everything profiled for Product Data MCP is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/productdatamcp-com/](https://apis.io/providers/productdatamcp-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (13)
+
+- [Product Data MCP Aliexpress API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-aliexpress-api/) — AliExpress: Products, prices, sales counts and buyer reviews from AliExpress, shipped to the US in USD.
+- [Product Data MCP Amazon API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-amazon-api/) — Amazon: Best-selling products on Amazon's US store and how often shoppers search for a term there.
+- [Product Data MCP Etsy API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-etsy-api/) — Etsy: Handmade, vintage and craft listings, shops and reviews from Etsy.
+- [Product Data MCP Feedback API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-feedback-api/) — Feedback: Report problems or ask for new data.
+- [Product Data MCP Games API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-games-api/) — PC game prices: What a PC game costs now across stores, and the lowest price on record.
+- [Product Data MCP Gumtree API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-gumtree-api/) — Gumtree: Classified ads from Gumtree UK, things for sale near you, with the seller's stats and similar ads.
+- [Product Data MCP Hm API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-hm-api/) — H&M: Products, prices and size availability from H&M's online stores.
+- [Product Data MCP Klarna API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-klarna-api/) — Klarna: Price comparison across stores in the US, from Klarna's shopping pages, with price history and reviews.
+- [Product Data MCP Products API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-products-api/) — Products: Packaged products by name or barcode, and shopper-reported shelf prices.
+- [Product Data MCP Recalls API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-recalls-api/) — Recalls: US consumer product recall notices, by product name or by the days they were posted.
+- [Product Data MCP Sephora API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-sephora-api/) — Sephora: Products from Sephora's US store, with shade prices, ratings and the brand directory.
+- [Product Data MCP Target API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-target-api/) — Target: Products from Target's US store, with brand, specifications, pictures, variants, ratings and the newest reviews.
+- [Product Data MCP Walmart API](https://apis.io/apis/productdatamcp-com/productdatamcp-com-walmart-api/) — Walmart: Products, prices, sellers' offers and customer reviews from Walmart's US store.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Product Data MCP Agentic Access](https://apis.io/agentic-access/productdatamcp-com/productdatamcp-com-agentic-access/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Productdatamcp Com Context](https://apis.io/jsonld/productdatamcp-com/productdatamcp-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Product Data MCP API Rules](https://apis.io/rules/productdatamcp-com/productdatamcp-com-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Product Data MCP Authentication](https://apis.io/security/productdatamcp-com/productdatamcp-com-authentication/)
+- [Product Data MCP Domain Security](https://apis.io/security/productdatamcp-com/productdatamcp-com-domain-security/)
+- [Product Data MCP Vulnerability Disclosure](https://apis.io/security/productdatamcp-com/productdatamcp-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Product Data MCP Plans Pricing](https://apis.io/plans/productdatamcp-com/productdatamcp-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://productdatamcp.com/?ref=apisio)
+- [Documentation](https://productdatamcp.com/docs)
+- [Getting started](https://productdatamcp.com/agent-setup.md)
+- [API reference](https://productdatamcp.com/openapi.json)
+- [Pricing](https://productdatamcp.com/pricing)
+- [Sign up](https://productdatamcp.com/login)
+- [Blog](https://productdatamcp.com/blog)
+- [Terms of service](https://productdatamcp.com/terms)
+- [Privacy policy](https://productdatamcp.com/privacy)
+- [Status](https://productdatamcp.com/status)
+
+## API Evangelist rating
+
+**Kin Score 59.7** — strong · rubric 0.30.0 · scored 2026-12-16
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 59.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 23.8 |
+| Developer ergonomics | 49.3 |
+| Access clarity | 59.1 |
+
+**Agent readiness 57.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | yes |
+| Consent Identity | signal |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/productdatamcp-com/](https://apis.io/providers/productdatamcp-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Product Data MCP: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/productdatamcp-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
